@@ -1,5 +1,10 @@
 #include "sort.h"
 
+/**
+* swap_with_prev - swaps node with the previous
+* @list: list whare the node is
+* @node: node to swap
+*/
 static void swap_with_prev(listint_t **list, listint_t *node)
 {
 	listint_t *prev;
