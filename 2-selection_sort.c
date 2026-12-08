@@ -9,7 +9,7 @@ void selection_sort(int *array, size_t size)
 {
 	size_t index = 0;
 	size_t index_deux;
-	int min;
+	size_t min;
 	int temp;
 
 	if (size <= 1)
@@ -22,9 +22,12 @@ void selection_sort(int *array, size_t size)
 			if (array[min] > array[index_deux])
 				min = index_deux;
 		}
-		temp = array[index];
-		array[index] = array[min];
-		array[min] = temp;
-		print_array(array, size);
+		if (min != index)
+		{
+			temp = array[index];
+			array[index] = array[min];
+			array[min] = temp;
+			print_array(array, size);
+		}
 	}
 }
