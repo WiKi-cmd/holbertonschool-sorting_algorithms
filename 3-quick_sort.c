@@ -41,7 +41,7 @@ static void sort_helper(int *array, size_t size, size_t low, size_t high)
 			i++;
 		}
 	swap_array(array, i, high);
-	if (i != high)
+	if (array[i] != array[high])
 		print_array(array, size);
 	if (i > low)
 		sort_helper(array, size, low, i - 1);
